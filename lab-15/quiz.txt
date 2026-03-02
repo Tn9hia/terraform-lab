@@ -1,0 +1,20 @@
+# Lab 15: State Operations Quiz
+# ==============================
+# Fill in the blank lines with the correct Terraform commands.
+# Run ./grade.sh to check your answers.
+
+# Q1: What command lists all resources currently in Terraform state?
+ANSWER_Q1=
+
+# Q2: What command shows detailed attributes of a specific resource?
+#     (provide the full subcommand, e.g. "terraform state show")
+ANSWER_Q2=
+
+# Q3: What command renames/moves a resource to a different state address?
+ANSWER_Q3=
+
+# Q4: What command removes a resource FROM state without destroying it?
+ANSWER_Q4=
+
+# Q5: What is the filename of the default local Terraform state file?
+ANSWER_Q5=

@@ -1,0 +1,9 @@
+# Source Data File
+# This file exists BEFORE Terraform runs — it is read as a data source
+
+database_url=postgres://localhost:5432/mydb
+cache_url=redis://localhost:6379
+api_endpoint=https://api.example.com
+max_connections=100
+timeout=30
+version=2.1.0
